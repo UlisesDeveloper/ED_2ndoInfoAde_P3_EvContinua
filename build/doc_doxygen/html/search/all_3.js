@@ -1,11 +1,6 @@
 var searchData=
 [
-  ['data_0',['data',['../structdata.html',1,'']]],
-  ['de_20abstracción_1',['Función de abstracción',['../repGuia_Tlf.html#faGuia_Tlf',1,'']]],
-  ['de_20la_20representación_2',['Invariante de la representación',['../repGuia_Tlf.html#invGuia_Tlf',1,'']]],
-  ['del_20tda_20guia_5ftlf_3',['Rep del TDA Guia_Tlf',['../repGuia_Tlf.html',1,'']]],
-  ['devolver_5frango_4',['Devolver_rango',['../classDiccionario.html#a97ec1c57af3b250f9439b751e36154de',1,'Diccionario']]],
-  ['diccionario_5',['Diccionario',['../classDiccionario.html',1,'Diccionario&lt; T, U &gt;'],['../classDiccionario.html#adad32f7bfd34b7a8631ff5f26033b369',1,'Diccionario::Diccionario()'],['../classDiccionario.html#ad8917f4e401b473139403dc5964e8307',1,'Diccionario::Diccionario(const Diccionario &amp;D)']]],
-  ['dictionary_6',['Dictionary',['../classDictionary.html',1,'Dictionary'],['../classDictionary.html#aee8d612bc9d323c38faba045ba384b8b',1,'Dictionary::Dictionary()'],['../classDictionary.html#a408e2c9dfcea8f536666b89fed403074',1,'Dictionary::Dictionary(const Dictionary &amp;other)']]],
-  ['diferencia_7',['diferencia',['../classDiccionario.html#a83ebe9b0f23f4e40b3d45e69cf0fcf81',1,'Diccionario']]]
+  ['abstracción_0',['Función de abstracción',['../repGuia_Tlf.html#faGuia_Tlf',1,'']]],
+  ['addsignificado_5fpalabra_1',['AddSignificado_Palabra',['../classDiccionario.html#a7e167da231bff610001df3c20cc9b7a7',1,'Diccionario']]],
+  ['anade_2',['anade',['../classDictionary.html#ab1435a78461843bd206b5234468e7044',1,'Dictionary']]]
 ];

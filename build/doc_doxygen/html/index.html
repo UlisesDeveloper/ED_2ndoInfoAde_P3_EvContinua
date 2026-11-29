@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.18.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Práctica. TDAs no lineales: Main Page</title>
+<title>Práctica. TDAs no lineales: Práctica Inicial: Diccionarios (List, set) y Guialf</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -107,10 +107,59 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div>
 </div>
 
-<div class="header">
-  <div class="headertitle"><div class="title">Práctica. TDAs no lineales Documentation</div></div>
+<div><div class="header">
+  <div class="headertitle"><div class="title">Práctica Inicial: Diccionarios (List, set) y Guialf </div></div>
 </div><!--header-->
 <div class="contents">
+<div class="textblock"><dl class="section author"><dt>Author</dt><dd>Ulises Romero López </dd>
+<dd>
+Juan Ruiz Cano </dd></dl>
+<dl class="section date"><dt>Date</dt><dd>Noviembre 2026</dd></dl>
+<h1 class="doxsection"><a class="anchor" id="intro"></a>
+Introducción</h1>
+<p>En esta práctica se han implementado y documentado tres Tipos de Datos Abstractos (TDA) haciendo uso de los contenedores de la biblioteca estándar de C++ (STL):</p><ul>
+<li><b>TDA <a class="el" href="classDiccionario.html" title="Diccionario de lista.">Diccionario</a> (<span class="tt"><a class="el" href="classDiccionario.html" title="Diccionario de lista.">Diccionario</a>&lt;T, U&gt;</span>):</b> Implementado como clase plantilla sobre <span class="tt">std::list</span>.</li>
+<li><b>TDA <a class="el" href="classDictionary.html" title="TDA Dictionary.">Dictionary</a> (<span class="tt"><a class="el" href="classDictionary.html" title="TDA Dictionary.">Dictionary</a></span>):</b> Implementado sobre <span class="tt">std::set&lt;std::string&gt;</span>.</li>
+<li><b>TDA <a class="el" href="classGuia__Tlf.html" title="T.D.A. Guia_Tlf.">Guia_Tlf</a> (<span class="tt"><a class="el" href="classGuia__Tlf.html" title="T.D.A. Guia_Tlf.">Guia_Tlf</a></span>):</b> Implementado sobre <span class="tt">std::map&lt;std::string, std::string&gt;</span>.</li>
+</ul>
+<hr  />
+<h1 class="doxsection"><a class="anchor" id="ia"></a>
+IA</h1>
+<p>Durante el desarrollo de esta practica se ha hecho uso ligero de herramientas de IA:</p><ul>
+<li><b>Gemini Hydrogen</b>: Usada para explicar que hacia falta poner un <span class="tt">#include "../src/diccionario.cpp"</span> al final de <a class="el" href="diccionario_8h_source.html">diccionario.h</a>.<br  />
+ Explicar porque habia un error relacionado con el uso de .starts_with() en C++14, ya que necesita que se use C++20.<br  />
+ Arreglar problema con el usodiccionario.cpp al no compilar porque tenia rastros de funciones cbegin cend y tercer argumento (useless) en funcion que solo permitia 2<br  />
+ Implementacion de la main page del doxygen ya que no sabiamos como se configuraba<br  />
+ Preguntar sobre decision de formato de salida a archivo para operador de sobrecarga de salida para guiatlf, por ello acabamos usando \t en vez de espacios para no confundir nom y apellidos con el numero<br  />
+</li>
+<li><b>Github Copilot</b>: Usada para copiar TDAS entre iteradores de las distintas clases para no tener que copiar y pegar a mano, modificando las ligeras diferencias entre los TDAS a mano<br  />
+ Usada para automatizar el test de los diferentes datos en la carpeta de data en material para comprobar que nuestra implementacion no habia fallado<br  />
+ Usada para dejarla que comprobara si el archivo de doxygen estaba bien generado y que cambiara un pequeño fallo de formato</li>
+<li><b>Cómo y por qué se ha utilizado:</b> Se ha empleado como herramienta de apoyo y verificación tras realizar nuestra propia implementación, con el objetivo de contrastar decisiones de diseño y garantizar una documentación sin avisos. Para recordarnos de metodos de cada uno de los tipos de datos de la STL usados hemos hecho uso de <a href="https://cplusplus.com/reference/">https://cplusplus.com/reference/</a></li>
+</ul>
+<hr  />
+ <h1 class="doxsection"><a class="anchor" id="tdas"></a>
+Descripción de los TDAs implementados</h1>
+<h2 class="doxsection"><a class="anchor" id="tda_diccionario"></a>
+1. TDA Diccionario (basado en list)</h2>
+<p>Almacena parejas <span class="tt">&lt;clave, lista_de_información_asociada&gt;</span> ordenadas de menor a mayor clave y sin claves repetidas, permitiendo asociar múltiples significados o definiciones a cada entrada. </p><pre class="fragment">Ficheros: `include/diccionario.h`, `src/diccionario.cpp`
+
+Funcionalidades principales: Inserción ordenada, consulta y adición de información asociada, borrado, cálculo de unión, diferencia, intersección, obtención de subdiccionarios por rango de claves e iteradores (`iterator` y `const_iterator`).
+</pre><h2 class="doxsection"><a class="anchor" id="tda_dictionary"></a>
+2. TDA Dictionary (basado en set)</h2>
+<p>Mantiene un conjunto de palabras (std::string) ordenadas alfabéticamente y sin duplicados, orientado a consultas rápidas de pertenencia y análisis léxico. </p><pre class="fragment">Ficheros: include/dictionary.h, src/dictionary.cpp
+
+Funcionalidades principales: Inserción, borrado, comprobación de existencia, unión de diccionarios, conteo de apariciones de un carácter, filtrado de palabras por longitud e iteradores (iterator y const_iterator).
+
+Programas de prueba: palabras_longitud, apariciones y union.
+</pre><h2 class="doxsection"><a class="anchor" id="tda_guiatlf"></a>
+3. TDA Guia_Tlf (basado en map)</h2>
+<p>Representa una guía telefónica mediante parejas &lt;nombre, teléfono&gt; ordenadas alfabéticamente por nombre y sin nombres repetidos. </p><pre class="fragment">Ficheros: include/guiatlf.h, src/guiatlf.cpp
+
+Funcionalidades principales: Acceso, inserción, modificación y borrado de teléfonos, unión (+), diferencia (-), intersección (inter), obtención de entradas previas (previos), filtrado por prefijo (filtro), operadores de flujo (&lt;&lt;, &gt;&gt;) e iterador (iterator).
+
+Programas de prueba: inter, modificar y filtro.
+</pre> </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
 </div><!-- doc-content -->

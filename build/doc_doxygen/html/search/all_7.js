@@ -1,9 +1,11 @@
 var searchData=
 [
-  ['insert_0',['insert',['../classDictionary.html#a7046bcc3b1c32a38ab7682d9b9774622',1,'Dictionary::insert()'],['../classGuia__Tlf.html#add78a6fe5e8090ad6f71bbb160b70f77',1,'Guia_Tlf::insert(string nombre, string tlf)'],['../classGuia__Tlf.html#a4c4e4cc9540896434edd915296e56c87',1,'Guia_Tlf::insert(pair&lt; string, string &gt; p)']]],
-  ['insertar_1',['Insertar',['../classDiccionario.html#af520b73907852cc8002260ddf9fb822c',1,'Diccionario']]],
-  ['inter_2',['inter',['../classGuia__Tlf.html#a66ae9af47399f6fa1b44204e90531648',1,'Guia_Tlf']]],
-  ['interseccion_3',['interseccion',['../classDiccionario.html#aec5d1639a73b97b0b449dda7277b24bb',1,'Diccionario']]],
-  ['invariante_20de_20la_20representación_4',['Invariante de la representación',['../repGuia_Tlf.html#invGuia_Tlf',1,'']]],
-  ['iterator_5',['iterator',['../classDiccionario_1_1iterator.html',1,'Diccionario&lt; T, U &gt;::iterator'],['../classDictionary_1_1iterator.html',1,'Dictionary::iterator'],['../classGuia__Tlf_1_1iterator.html',1,'Guia_Tlf::iterator'],['../classDiccionario_1_1iterator.html#a37f6e3ffdb007c1dd6f9ad5b48e1bbf9',1,'Diccionario::iterator::iterator()'],['../classDiccionario_1_1iterator.html#accaabdfed24656a74484d658e2479904',1,'Diccionario::iterator::iterator(const typename list&lt; data&lt; T, U &gt; &gt;::iterator &amp;a)'],['../classDiccionario_1_1iterator.html#a494b92c0ce3df7a29de15e2844d4a525',1,'Diccionario::iterator::iterator(const iterator &amp;a)'],['../classDictionary_1_1iterator.html#a916e7d7bf8d9b5377e16c34726251cbf',1,'Dictionary::iterator::iterator()'],['../classDictionary_1_1iterator.html#adcf6fa16b49ce3d3e09214e9b37c15eb',1,'Dictionary::iterator::iterator(const set&lt; string &gt;::iterator &amp;otro)'],['../classDictionary_1_1iterator.html#ad4d8095db4e40e3a9fc267c2b72ca077',1,'Dictionary::iterator::iterator(const iterator &amp;otro)'],['../classGuia__Tlf_1_1iterator.html#acbe11597811e5bb43529cac047e6b4e9',1,'Guia_Tlf::iterator::iterator()'],['../classGuia__Tlf_1_1iterator.html#a23a9b581978559485437f1f059e0932c',1,'Guia_Tlf::iterator::iterator(const map&lt; string, string &gt;::iterator &amp;otro)'],['../classGuia__Tlf_1_1iterator.html#a34c594802d1679fa397702cfdc973f4c',1,'Guia_Tlf::iterator::iterator(const iterator &amp;otro)']]]
+  ['empty_0',['empty',['../classDictionary.html#ab45dc9793957e562ccc104150fc7af8f',1,'Dictionary']]],
+  ['en_20list_1',['1. TDA Diccionario (basado en list)',['../index.html#tda_diccionario',1,'']]],
+  ['en_20map_2',['3. TDA Guia_Tlf (basado en map)',['../index.html#tda_guiatlf',1,'']]],
+  ['en_20set_3',['2. TDA Dictionary (basado en set)',['../index.html#tda_dictionary',1,'']]],
+  ['end_4',['end',['../classDiccionario.html#a1e2c1ae983bdf0abdf045995b275fcd3',1,'Diccionario::end()'],['../classDiccionario.html#a7a227d9a397c6936df480011236e9659',1,'Diccionario::end() const'],['../classGuia__Tlf.html#a8634ac1042bfe924e59db3ed44152a70',1,'Guia_Tlf::end()']]],
+  ['erase_5',['erase',['../classDictionary.html#ade0c02d2c1f45e826a87f52c4f1d0ee6',1,'Dictionary']]],
+  ['esta_5fclave_6',['Esta_Clave',['../classDiccionario.html#a0006e0853bc1a46293432a8626f4df3b',1,'Diccionario']]],
+  ['exists_7',['exists',['../classDictionary.html#a271c7a91f40d15b8f2b35d0ca79d5c64',1,'Dictionary']]]
 ];

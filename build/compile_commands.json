@@ -13,6 +13,42 @@
 },
 {
   "directory": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build",
+  "command": "/usr/bin/g++ -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include -g -std=gnu++14 -o CMakeFiles/filtro.dir/estudiante/src/filtro.cpp.o -c /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/filtro.cpp",
+  "file": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/filtro.cpp",
+  "output": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build/CMakeFiles/filtro.dir/estudiante/src/filtro.cpp.o"
+},
+{
+  "directory": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build",
+  "command": "/usr/bin/g++ -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include -g -std=gnu++14 -o CMakeFiles/filtro.dir/estudiante/src/guiatlf.cpp.o -c /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/guiatlf.cpp",
+  "file": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/guiatlf.cpp",
+  "output": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build/CMakeFiles/filtro.dir/estudiante/src/guiatlf.cpp.o"
+},
+{
+  "directory": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build",
+  "command": "/usr/bin/g++ -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include -g -std=gnu++14 -o CMakeFiles/modificar.dir/estudiante/src/modificar.cpp.o -c /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/modificar.cpp",
+  "file": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/modificar.cpp",
+  "output": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build/CMakeFiles/modificar.dir/estudiante/src/modificar.cpp.o"
+},
+{
+  "directory": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build",
+  "command": "/usr/bin/g++ -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include -g -std=gnu++14 -o CMakeFiles/modificar.dir/estudiante/src/guiatlf.cpp.o -c /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/guiatlf.cpp",
+  "file": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/guiatlf.cpp",
+  "output": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build/CMakeFiles/modificar.dir/estudiante/src/guiatlf.cpp.o"
+},
+{
+  "directory": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build",
+  "command": "/usr/bin/g++ -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include -g -std=gnu++14 -o CMakeFiles/inter.dir/estudiante/src/inter.cpp.o -c /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/inter.cpp",
+  "file": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/inter.cpp",
+  "output": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build/CMakeFiles/inter.dir/estudiante/src/inter.cpp.o"
+},
+{
+  "directory": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build",
+  "command": "/usr/bin/g++ -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include -g -std=gnu++14 -o CMakeFiles/inter.dir/estudiante/src/guiatlf.cpp.o -c /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/guiatlf.cpp",
+  "file": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/guiatlf.cpp",
+  "output": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build/CMakeFiles/inter.dir/estudiante/src/guiatlf.cpp.o"
+},
+{
+  "directory": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build",
   "command": "/usr/bin/g++ -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include -g -std=gnu++14 -o CMakeFiles/union.dir/estudiante/src/union.cpp.o -c /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/union.cpp",
   "file": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/union.cpp",
   "output": "/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build/CMakeFiles/union.dir/estudiante/src/union.cpp.o"

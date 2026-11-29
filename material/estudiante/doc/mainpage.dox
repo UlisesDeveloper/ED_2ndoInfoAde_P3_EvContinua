@@ -1,0 +1,58 @@
+/**
+@mainpage Práctica Inicial: Diccionarios (List, set) y Guialf
+
+@author Ulises Romero López
+@author Juan Ruiz Cano
+@date Noviembre 2026
+
+
+@section intro Introducción
+En esta práctica se han implementado y documentado tres Tipos de Datos Abstractos (TDA) haciendo uso de los contenedores de la biblioteca estándar de C++ (STL):
+- **TDA Diccionario (`Diccionario<T, U>`):** Implementado como clase plantilla sobre `std::list`.
+- **TDA Dictionary (`Dictionary`):** Implementado sobre `std::set<std::string>`.
+- **TDA Guia_Tlf (`Guia_Tlf`):** Implementado sobre `std::map<std::string, std::string>`.
+
+---
+
+@section ia IA
+Durante el desarrollo de esta practica se ha hecho uso ligero de herramientas de IA:
+- **Gemini Hydrogen**: Usada para explicar que hacia falta poner un `#include "../src/diccionario.cpp"` al final de diccionario.h.\n 
+                       Explicar porque habia un error relacionado con el uso de .starts_with() en C++14, ya que necesita que se use C++20.\n 
+                       Arreglar problema con el usodiccionario.cpp al no compilar porque tenia rastros de funciones cbegin cend y tercer argumento (useless) en funcion que solo permitia 2\n 
+                       Implementacion de la main page del doxygen ya que no sabiamos como se configuraba\n 
+                       Preguntar sobre decision de formato de salida a archivo para operador de sobrecarga de salida para guiatlf, por ello acabamos usando \t en vez de espacios para no confundir nom y apellidos con el numero\n 
+- **Github Copilot**: Usada para copiar TDAS entre iteradores de las distintas clases para no tener que copiar y pegar a mano, modificando las ligeras diferencias entre los TDAS a mano\n
+                      Usada para automatizar el test de los diferentes datos en la carpeta de data en material para comprobar que nuestra implementacion no habia fallado\n 
+                      Usada para dejarla que comprobara si el archivo de doxygen estaba bien generado y que cambiara un pequeño fallo de formato
+- **Cómo y por qué se ha utilizado:** Se ha empleado como herramienta de apoyo y verificación tras realizar nuestra propia implementación, con el objetivo de contrastar decisiones de diseño y garantizar una documentación sin avisos. Para recordarnos de metodos de cada uno de los tipos de datos de la STL usados hemos hecho uso de https://cplusplus.com/reference/
+
+---
+@section tdas Descripción de los TDAs implementados
+
+@subsection tda_diccionario 1. TDA Diccionario (basado en list)
+Almacena parejas `<clave, lista_de_información_asociada>` ordenadas de menor a mayor clave y sin claves repetidas, permitiendo asociar múltiples significados o definiciones a cada entrada.
+
+    Ficheros: `include/diccionario.h`, `src/diccionario.cpp`
+    
+    Funcionalidades principales: Inserción ordenada, consulta y adición de información asociada, borrado, cálculo de unión, diferencia, intersección, obtención de subdiccionarios por rango de claves e iteradores (`iterator` y `const_iterator`).
+
+
+@subsection tda_dictionary 2. TDA Dictionary (basado en set)
+Mantiene un conjunto de palabras (std::string) ordenadas alfabéticamente y sin duplicados, orientado a consultas rápidas de pertenencia y análisis léxico.
+
+    Ficheros: include/dictionary.h, src/dictionary.cpp
+
+    Funcionalidades principales: Inserción, borrado, comprobación de existencia, unión de diccionarios, conteo de apariciones de un carácter, filtrado de palabras por longitud e iteradores (iterator y const_iterator).
+
+    Programas de prueba: palabras_longitud, apariciones y union.
+
+@subsection tda_guiatlf 3. TDA Guia_Tlf (basado en map)
+Representa una guía telefónica mediante parejas <nombre, teléfono> ordenadas alfabéticamente por nombre y sin nombres repetidos.
+
+    Ficheros: include/guiatlf.h, src/guiatlf.cpp
+
+    Funcionalidades principales: Acceso, inserción, modificación y borrado de teléfonos, unión (+), diferencia (-), intersección (inter), obtención de entradas previas (previos), filtrado por prefijo (filtro), operadores de flujo (<<, >>) e iterador (iterator).
+
+    Programas de prueba: inter, modificar y filtro.
+
+*/

@@ -121,9 +121,10 @@ Guia_Tlf Guia_Tlf::filtro(const string & c){
     Guia_Tlf res;
     //const char* cenc= c.c_str(); //string de c 
     //no hace falta se puede [] con strings normales y hay starts_with() para strings
+    //gcc no deja porque el make dice c++14 y es algo del 20 
 
     for(auto it = datos.begin(); it!= datos.end(); ++it){
-        if((*it).first.starts_with(c)){
+        if ((*it).first.compare(0, c.size(), c) == 0) {
             res.insert({(*it).first, (*it).second});
         }
     }

@@ -88,6 +88,147 @@ build usodiccionario: CXX_EXECUTABLE_LINKER__usodiccionario_Debug CMakeFiles/uso
   TARGET_SUPPORT_DIR = CMakeFiles/usodiccionario.dir
 
 # =============================================================================
+# Object build statements for EXECUTABLE target filtro
+
+
+#############################################
+# Order-only phony target for filtro
+
+build cmake_object_order_depends_target_filtro: phony || .
+
+build CMakeFiles/filtro.dir/estudiante/src/filtro.cpp.o: CXX_COMPILER__filtro_unscanned_Debug /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/filtro.cpp || cmake_object_order_depends_target_filtro
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/filtro.dir/estudiante/src/filtro.cpp.o.d
+  FLAGS = -g -std=gnu++14
+  INCLUDES = -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include
+  OBJECT_DIR = CMakeFiles/filtro.dir
+  OBJECT_FILE_DIR = CMakeFiles/filtro.dir/estudiante/src
+  TARGET_SUPPORT_DIR = CMakeFiles/filtro.dir
+
+build CMakeFiles/filtro.dir/estudiante/src/guiatlf.cpp.o: CXX_COMPILER__filtro_unscanned_Debug /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/guiatlf.cpp || cmake_object_order_depends_target_filtro
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/filtro.dir/estudiante/src/guiatlf.cpp.o.d
+  FLAGS = -g -std=gnu++14
+  INCLUDES = -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include
+  OBJECT_DIR = CMakeFiles/filtro.dir
+  OBJECT_FILE_DIR = CMakeFiles/filtro.dir/estudiante/src
+  TARGET_SUPPORT_DIR = CMakeFiles/filtro.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target filtro
+
+
+#############################################
+# Link the executable filtro
+
+build filtro: CXX_EXECUTABLE_LINKER__filtro_Debug CMakeFiles/filtro.dir/estudiante/src/filtro.cpp.o CMakeFiles/filtro.dir/estudiante/src/guiatlf.cpp.o
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/filtro.dir/link.d
+  FLAGS = -g
+  LINK_FLAGS = -Wl,--dependency-file=CMakeFiles/filtro.dir/link.d
+  OBJECT_DIR = CMakeFiles/filtro.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = filtro
+  TARGET_PDB = filtro.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles/filtro.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target modificar
+
+
+#############################################
+# Order-only phony target for modificar
+
+build cmake_object_order_depends_target_modificar: phony || .
+
+build CMakeFiles/modificar.dir/estudiante/src/modificar.cpp.o: CXX_COMPILER__modificar_unscanned_Debug /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/modificar.cpp || cmake_object_order_depends_target_modificar
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/modificar.dir/estudiante/src/modificar.cpp.o.d
+  FLAGS = -g -std=gnu++14
+  INCLUDES = -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include
+  OBJECT_DIR = CMakeFiles/modificar.dir
+  OBJECT_FILE_DIR = CMakeFiles/modificar.dir/estudiante/src
+  TARGET_SUPPORT_DIR = CMakeFiles/modificar.dir
+
+build CMakeFiles/modificar.dir/estudiante/src/guiatlf.cpp.o: CXX_COMPILER__modificar_unscanned_Debug /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/guiatlf.cpp || cmake_object_order_depends_target_modificar
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/modificar.dir/estudiante/src/guiatlf.cpp.o.d
+  FLAGS = -g -std=gnu++14
+  INCLUDES = -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include
+  OBJECT_DIR = CMakeFiles/modificar.dir
+  OBJECT_FILE_DIR = CMakeFiles/modificar.dir/estudiante/src
+  TARGET_SUPPORT_DIR = CMakeFiles/modificar.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target modificar
+
+
+#############################################
+# Link the executable modificar
+
+build modificar: CXX_EXECUTABLE_LINKER__modificar_Debug CMakeFiles/modificar.dir/estudiante/src/modificar.cpp.o CMakeFiles/modificar.dir/estudiante/src/guiatlf.cpp.o
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/modificar.dir/link.d
+  FLAGS = -g
+  LINK_FLAGS = -Wl,--dependency-file=CMakeFiles/modificar.dir/link.d
+  OBJECT_DIR = CMakeFiles/modificar.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = modificar
+  TARGET_PDB = modificar.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles/modificar.dir
+
+# =============================================================================
+# Object build statements for EXECUTABLE target inter
+
+
+#############################################
+# Order-only phony target for inter
+
+build cmake_object_order_depends_target_inter: phony || .
+
+build CMakeFiles/inter.dir/estudiante/src/inter.cpp.o: CXX_COMPILER__inter_unscanned_Debug /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/inter.cpp || cmake_object_order_depends_target_inter
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/inter.dir/estudiante/src/inter.cpp.o.d
+  FLAGS = -g -std=gnu++14
+  INCLUDES = -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include
+  OBJECT_DIR = CMakeFiles/inter.dir
+  OBJECT_FILE_DIR = CMakeFiles/inter.dir/estudiante/src
+  TARGET_SUPPORT_DIR = CMakeFiles/inter.dir
+
+build CMakeFiles/inter.dir/estudiante/src/guiatlf.cpp.o: CXX_COMPILER__inter_unscanned_Debug /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/src/guiatlf.cpp || cmake_object_order_depends_target_inter
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/inter.dir/estudiante/src/guiatlf.cpp.o.d
+  FLAGS = -g -std=gnu++14
+  INCLUDES = -I/home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/material/estudiante/include
+  OBJECT_DIR = CMakeFiles/inter.dir
+  OBJECT_FILE_DIR = CMakeFiles/inter.dir/estudiante/src
+  TARGET_SUPPORT_DIR = CMakeFiles/inter.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target inter
+
+
+#############################################
+# Link the executable inter
+
+build inter: CXX_EXECUTABLE_LINKER__inter_Debug CMakeFiles/inter.dir/estudiante/src/inter.cpp.o CMakeFiles/inter.dir/estudiante/src/guiatlf.cpp.o
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/inter.dir/link.d
+  FLAGS = -g
+  LINK_FLAGS = -Wl,--dependency-file=CMakeFiles/inter.dir/link.d
+  OBJECT_DIR = CMakeFiles/inter.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = inter
+  TARGET_PDB = inter.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles/inter.dir
+
+# =============================================================================
 # Object build statements for EXECUTABLE target union
 
 
@@ -277,7 +418,7 @@ build CMakeFiles/doc_doxygen | ${cmake_ninja_workdir}CMakeFiles/doc_doxygen: CUS
 #############################################
 # Folder: /home/ulises/Documents/ugr/2ndo/1er_cuatri/estructuraDatos/practicas/P3_EvContinua/build
 
-build all: phony usodiccionario union palabras_longitud apariciones doc_doxygen
+build all: phony usodiccionario filtro modificar inter union palabras_longitud apariciones doc_doxygen
 
 # =============================================================================
 # Built-in targets

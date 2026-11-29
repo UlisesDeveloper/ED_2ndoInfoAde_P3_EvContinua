@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['guia_5ftlf_0',['Rep del TDA Guia_Tlf',['../repGuia_Tlf.html',1,'']]]
+  ['abstracción_0',['Función de abstracción',['../repGuia_Tlf.html#faGuia_Tlf',1,'']]]
 ];

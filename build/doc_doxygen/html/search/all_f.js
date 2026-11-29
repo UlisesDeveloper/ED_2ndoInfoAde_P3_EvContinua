@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['union_5fd_0',['union_d',['../classDiccionario.html#a29d3fd084eac1fcda4816f3b7c5ac0f3',1,'Diccionario']]]
+  ['rep_20del_20tda_20guia_5ftlf_0',['Rep del TDA Guia_Tlf',['../repGuia_Tlf.html',1,'']]],
+  ['representación_1',['Invariante de la representación',['../repGuia_Tlf.html#invGuia_Tlf',1,'']]]
 ];

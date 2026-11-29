@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['rep_20del_20tda_20guia_5ftlf_0',['Rep del TDA Guia_Tlf',['../repGuia_Tlf.html',1,'']]],
-  ['representación_1',['Invariante de la representación',['../repGuia_Tlf.html#invGuia_Tlf',1,'']]]
+  ['map_0',['3. TDA Guia_Tlf (basado en map)',['../index.html#tda_guiatlf',1,'']]],
+  ['modi_1',['modi',['../classGuia__Tlf.html#a7d2958637738c6c23ac0459b3dc4e3e1',1,'Guia_Tlf']]]
 ];

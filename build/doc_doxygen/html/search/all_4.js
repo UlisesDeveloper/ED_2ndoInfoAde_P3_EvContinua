@@ -1,8 +1,9 @@
 var searchData=
 [
-  ['empty_0',['empty',['../classDictionary.html#ab45dc9793957e562ccc104150fc7af8f',1,'Dictionary']]],
-  ['end_1',['end',['../classDiccionario.html#a1e2c1ae983bdf0abdf045995b275fcd3',1,'Diccionario::end()'],['../classDiccionario.html#a7a227d9a397c6936df480011236e9659',1,'Diccionario::end() const'],['../classGuia__Tlf.html#a8634ac1042bfe924e59db3ed44152a70',1,'Guia_Tlf::end()']]],
-  ['erase_2',['erase',['../classDictionary.html#ade0c02d2c1f45e826a87f52c4f1d0ee6',1,'Dictionary']]],
-  ['esta_5fclave_3',['Esta_Clave',['../classDiccionario.html#a0006e0853bc1a46293432a8626f4df3b',1,'Diccionario']]],
-  ['exists_4',['exists',['../classDictionary.html#a271c7a91f40d15b8f2b35d0ca79d5c64',1,'Dictionary']]]
+  ['basado_20en_20list_0',['1. TDA Diccionario (basado en list)',['../index.html#tda_diccionario',1,'']]],
+  ['basado_20en_20map_1',['3. TDA Guia_Tlf (basado en map)',['../index.html#tda_guiatlf',1,'']]],
+  ['basado_20en_20set_2',['2. TDA Dictionary (basado en set)',['../index.html#tda_dictionary',1,'']]],
+  ['begin_3',['begin',['../classDiccionario.html#aacd300de3e06e12e8f213df624fdd46e',1,'Diccionario::begin()'],['../classDiccionario.html#a0218f5f4801a39ac0c54d0d237d0c4ac',1,'Diccionario::begin() const'],['../classGuia__Tlf.html#a2a325e84f226b0c9776115da309493ba',1,'Guia_Tlf::begin()']]],
+  ['borrar_4',['Borrar',['../classDiccionario.html#a749624bd5c617b21b8c0d4c7d231377d',1,'Diccionario']]],
+  ['borrar_5',['borrar',['../classGuia__Tlf.html#a57e32bbc9e76567d22e5275d4d2a6515',1,'Guia_Tlf::borrar(const string &amp;nombre)'],['../classGuia__Tlf.html#af8adac24fd35985b9016a4a38cca60f4',1,'Guia_Tlf::borrar(const string &amp;nombre, const string &amp;tlf)']]]
 ];

@@ -25,6 +25,7 @@
 var NAVTREE =
 [
   [ "Práctica. TDAs no lineales", "index.html", [
+    [ "Práctica Inicial: Diccionarios (List, set) y Guialf", "index.html", "index" ],
     [ "Rep del TDA Guia_Tlf", "repGuia_Tlf.html", [
       [ "Invariante de la representación", "repGuia_Tlf.html#invGuia_Tlf", null ],
       [ "Función de abstracción", "repGuia_Tlf.html#faGuia_Tlf", null ]

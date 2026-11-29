@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['rep_20del_20tda_20guia_5ftlf_0',['Rep del TDA Guia_Tlf',['../repGuia_Tlf.html',1,'']]],
-  ['representación_1',['Invariante de la representación',['../repGuia_Tlf.html#invGuia_Tlf',1,'']]]
+  ['en_20list_0',['1. TDA Diccionario (basado en list)',['../index.html#tda_diccionario',1,'']]],
+  ['en_20map_1',['3. TDA Guia_Tlf (basado en map)',['../index.html#tda_guiatlf',1,'']]],
+  ['en_20set_2',['2. TDA Dictionary (basado en set)',['../index.html#tda_dictionary',1,'']]]
 ];
