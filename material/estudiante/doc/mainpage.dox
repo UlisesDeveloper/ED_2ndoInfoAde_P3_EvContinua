@@ -21,6 +21,7 @@ Durante el desarrollo de esta practica se ha hecho uso ligero de herramientas de
                        Arreglar problema con el usodiccionario.cpp al no compilar porque tenia rastros de funciones cbegin cend y tercer argumento (useless) en funcion que solo permitia 2\n 
                        Implementacion de la main page del doxygen ya que no sabiamos como se configuraba\n 
                        Preguntar sobre decision de formato de salida a archivo para operador de sobrecarga de salida para guiatlf, por ello acabamos usando \t en vez de espacios para no confundir nom y apellidos con el numero\n 
+                       Explicacion para entender los typename\n 
 - **Github Copilot**: Usada para copiar TDAS entre iteradores de las distintas clases para no tener que copiar y pegar a mano, modificando las ligeras diferencias entre los TDAS a mano\n
                       Usada para automatizar el test de los diferentes datos en la carpeta de data en material para comprobar que nuestra implementacion no habia fallado\n 
                       Usada para dejarla que comprobara si el archivo de doxygen estaba bien generado y que cambiara un pequeño fallo de formato
